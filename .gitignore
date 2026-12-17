@@ -1,0 +1,26 @@
+# Credenciais e variáveis de ambiente
+.env
+.env.local
+.env.*
+!.env.example
+
+# Ambiente virtual
+.venv/
+
+# Bytecode e caches do Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs e saídas geradas pelos laboratórios
+*.log
+incidents.csv
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Configurações locais do Claude Code
+.claude/settings.local.json
